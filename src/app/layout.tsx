@@ -21,13 +21,13 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Sonal Parmar | Digital Observatory",
-  description: "The digital observatory of a curious engineer. Finite Life. Infinite Curiosity. Exploring software systems, AI pipelines, and human curiosity.",
-  keywords: ["Sonal Parmar", "Engineer", "Builder", "Portfolio", "Digital Observatory", "AI", "Software Architecture"],
+  title: "Sonal Parmar | A World Built by Curiosity — Interactive 3D City",
+  description: "Explore the interactive 3D miniature city of Sonal Parmar—curious engineer, S.Y. B.Tech CSE (Data Science) at DJSCE, building systems, AI pipelines, and spatial experiences.",
+  keywords: ["Sonal Parmar", "3D Portfolio", "Three.js", "DJSCE", "Data Science", "A World Built by Curiosity", "mini_redis", "SafeStep", "Nova AI"],
   authors: [{ name: "Sonal Parmar" }],
   openGraph: {
-    title: "Sonal Parmar | Digital Observatory",
-    description: "Finite Life. Infinite Curiosity. The digital observatory of a curious engineer.",
+    title: "Sonal Parmar | A World Built by Curiosity",
+    description: "An interactive 3D miniature world built by curiosity. S.Y. B.Tech CSE (Data Science) at DJSCE.",
     type: "website",
   },
 };
@@ -40,7 +40,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="scroll-smooth">
       <body
-        className={`${inter.variable} ${outfit.variable} ${jetbrainsMono.variable} bg-cosmos-950 text-starlight-100 antialiased selection:bg-gold-500/30 selection:text-white`}
+        className={`${inter.variable} ${outfit.variable} ${jetbrainsMono.variable} bg-sky-200 text-pastel-charcoal antialiased selection:bg-pastel-lavender selection:text-slate-900`}
       >
         {children}
       </body>

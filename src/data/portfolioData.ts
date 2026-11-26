@@ -1,3 +1,18 @@
+export interface CityBuilding {
+  id: string;
+  name: string;
+  section: "about" | "projects" | "experience" | "skills" | "contact";
+  categoryTitle: string;
+  tagline: string;
+  position: [number, number, number];
+  color: string;
+  roofColor: string;
+  accentColor: string;
+  description: string;
+  iconName: string;
+  dialogues: { speaker: string; text: string }[];
+}
+
 export interface ProjectMission {
   id: string;
   title: string;
@@ -57,24 +72,24 @@ export interface Certification {
 
 export const PORTFOLIO_DATA = {
   personal: {
-    name: "SONAL PARMAR",
-    tagline: "FINITE LIFE. INFINITE CURIOSITY.",
+    name: "Sonal Parmar",
+    tagline: "A World Built by Curiosity",
+    subtagline: "Finite Life. Infinite Curiosity.",
+    education: "Computer Science and Engineering (Data Science), S.Y. B.Tech, Dwarkadas J. Sanghvi College of Engineering (DJSCE), Mumbai",
+    extracurricular: "Editorial Co-Comm at DJS Polygon",
     roles: [
-      "B.Tech CSE (Data Science) at D. J. Sanghvi (DJSCE)",
+      "S.Y. B.Tech CSE (Data Science) at DJSCE",
+      "Editorial Co-Comm at DJS Polygon",
+      "Creatives Co-Comm Member at S4DS",
       "MH CET State Rank 1566 (Top 2% of 70,000+)",
-      "Creatives Co-Comm Member at S4DS (Society for Data Science)",
-      "GDG National Top 45 Finalist",
-      "Full-Stack & Systems Builder"
+      "Systems, AI & Spatial Builder"
     ],
     location: "Mumbai, India",
     email: "sonal.parmar@somaiya.edu",
     phone: "+91 8766686204",
     github: "https://github.com/Sonal-sp",
-    linkedin: "https://www.linkedin.com/in/sonal-parmar-8898752a2",
-    medium: "https://medium.com/@airryaxolotl2607",
-    notion: "#",
     resumeUrl: "#",
-    version: "v5.3.0-OBSERVATORY",
+    version: "v6.0.0-3D-CITY",
     stats: {
       projectsBuilt: 9,
       nationalRank: "MH CET Rank 1566",
@@ -83,6 +98,95 @@ export const PORTFOLIO_DATA = {
       status: "DJSCE CSE (Data Science)",
     }
   },
+
+  cityBuildings: [
+    {
+      id: "curiosity-house",
+      name: "The Curiosity House",
+      section: "about",
+      categoryTitle: "About Me & Origins",
+      tagline: "Where every great idea starts with asking why",
+      position: [-3.2, 0, 2.2],
+      color: "#FFF8EC",
+      roofColor: "#F6D8C8",
+      accentColor: "#F59E0B",
+      description: "A warm, welcoming modern house surrounded by blooming trees. Inside lies Sonal's background, academic path at DJSCE, and the curiosity mindset.",
+      iconName: "Home",
+      dialogues: [
+        { speaker: "Curious Kid", text: "Who lives in this cozy house?" },
+        { speaker: "Companion", text: "Sonal Parmar! A builder from DJSCE who turns questions into systems." },
+        { speaker: "Curious Kid", text: "Let's step inside and find out more!" }
+      ]
+    },
+    {
+      id: "museum-of-curiosity",
+      name: "Museum of Curiosity",
+      section: "projects",
+      categoryTitle: "Signature Projects Landmark",
+      tagline: "Architectural showcase of systems, AI pipelines & interactive apps",
+      position: [0, 0, 0],
+      color: "#F3EFFF",
+      roofColor: "#A38DFD",
+      accentColor: "#7B61FF",
+      description: "The signature architectural landmark of the miniature city. A curved, modern glass pavilion showcasing 9 functional projects including mini_redis in Rust, Nova Voice Assistant, SafeStep IoT, and Cine-AI.",
+      iconName: "Layers",
+      dialogues: [
+        { speaker: "Visitor", text: "Look at that grand curved pavilion in the center!" },
+        { speaker: "Engineer", text: "That's where the 9 projects live—from Rust key-value databases to wearable ESP32 IoT!" }
+      ]
+    },
+    {
+      id: "editorial-studio",
+      name: "The Editorial Studio",
+      section: "experience",
+      categoryTitle: "Experience & Editorial Roles",
+      tagline: "Words, systems, and creative publications",
+      position: [3.4, 0, 2.0],
+      color: "#FFFDF5",
+      roofColor: "#FDECC8",
+      accentColor: "#D97706",
+      description: "A creative publishing studio representing Editorial Co-Comm at DJS Polygon, Creatives Co-Comm at S4DS, and IT operations at KJSSC.",
+      iconName: "BookOpen",
+      dialogues: [
+        { speaker: "Student", text: "Is that a printing press and typography studio?" },
+        { speaker: "Editor", text: "Yes! Editorial Co-Comm at DJS Polygon and S4DS Creatives Co-Comm." }
+      ]
+    },
+    {
+      id: "discovery-lab",
+      name: "The Discovery Lab",
+      section: "skills",
+      categoryTitle: "Technical Skills & Instruments",
+      tagline: "Interactive experimentation with languages, systems & data science",
+      position: [-3.3, 0, -2.4],
+      color: "#EBF5FC",
+      roofColor: "#93C5FD",
+      accentColor: "#3B82F6",
+      description: "A futuristic friendly research laboratory filled with interactive telemetry stations, categorizing programming languages, systems, AI/ML, and embedded IoT.",
+      iconName: "Cpu",
+      dialogues: [
+        { speaker: "Scientist", text: "Telemetry sensors are active!" },
+        { speaker: "Researcher", text: "Testing Rust Tokio concurrency, Python data science, and WebRTC streaming." }
+      ]
+    },
+    {
+      id: "post-office",
+      name: "The Miniature Post Office",
+      section: "contact",
+      categoryTitle: "Contact & Postal Station",
+      tagline: "Send a message across the globe or visit GitHub",
+      position: [3.3, 0, -2.4],
+      color: "#FFF0EC",
+      roofColor: "#FCA5A5",
+      accentColor: "#EF4444",
+      description: "A charming miniature postal station with a letterbox, instant message portal, email connection, and direct dispatch to GitHub @Sonal-sp.",
+      iconName: "Mail",
+      dialogues: [
+        { speaker: "Postmaster", text: "Mail dispatch ready! Want to send a message?" },
+        { speaker: "Traveler", text: "You can reach Sonal directly or inspect all code on GitHub!" }
+      ]
+    }
+  ] as CityBuilding[],
 
   competitions: [
     {
@@ -178,7 +282,7 @@ export const PORTFOLIO_DATA = {
       {
         year: "2026 • Higher Engineering Milestone",
         title: "MH CET Rank 1566 & Admission to D. J. Sanghvi (DJSCE)",
-        story: "Ranked 1566 among 70,000+ candidates across Maharashtra State in the MH CET examination. Admitted to Dwarkadas J. Sanghvi College of Engineering (DJSCE) for B.Tech in Computer Science & Engineering (Data Science). Joined the Society for Data Science (S4DS) as Creatives Co-Committee Member."
+        story: "Ranked 1566 among 70,000+ candidates across Maharashtra State in the MH CET examination. Admitted to Dwarkadas J. Sanghvi College of Engineering (DJSCE) for B.Tech in Computer Science & Engineering (Data Science). Serving as Editorial Co-Comm at DJS Polygon and Creatives Co-Comm Member at Society for Data Science (S4DS)."
       },
       {
         year: "2026 • Systems & Capstone Releases",
@@ -849,7 +953,7 @@ export const PORTFOLIO_DATA = {
       githubUrl: "https://github.com/Sonal-sp/Swift-Shift",
       liveUrl: "https://swift-shift-xi.vercel.app/"
     }
-  ],
+  ] as ProjectMission[],
 
   thoughtArchive: [
     {
@@ -947,8 +1051,8 @@ export const PORTFOLIO_DATA = {
       year: "2026",
       title: "B.Tech CSE (Data Science) at D. J. Sanghvi (DJSCE)",
       subtitle: "MH CET State Rank 1566 / 70,000+ Candidates",
-      description: "Secured All Maharashtra Rank 1566 out of 70,000+ candidates in Maharashtra State CET. Admitted to Dwarkadas J. Sanghvi College of Engineering (DJSCE) in Computer Science & Engineering (Data Science). Appointed Creatives Co-Committee Member at Society for Data Science (S4DS).",
-      highlights: ["MH CET Rank 1566 / 70,000+", "D. J. Sanghvi (DJSCE)", "CSE (Data Science)", "S4DS Creatives Co-Comm"],
+      description: "Secured All Maharashtra Rank 1566 out of 70,000+ candidates in Maharashtra State CET. Admitted to Dwarkadas J. Sanghvi College of Engineering (DJSCE) in Computer Science & Engineering (Data Science). Serving as Editorial Co-Comm at DJS Polygon and Creatives Co-Comm Member at Society for Data Science (S4DS).",
+      highlights: ["MH CET Rank 1566 / 70,000+", "D. J. Sanghvi (DJSCE)", "CSE (Data Science)", "Editorial Co-Comm at DJS Polygon", "S4DS Creatives Co-Comm"],
       type: "Education"
     },
     {

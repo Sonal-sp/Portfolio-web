@@ -14,39 +14,85 @@
 }
 
 body {
-  background-color: #030712;
-  color: #f8fafc;
+  background-color: #DCEEFF;
+  color: #1E293B;
   font-family: var(--font-inter);
   overflow-x: hidden;
-  selection-background-color: rgba(245, 158, 11, 0.3);
-  selection-color: #ffffff;
+  selection-background-color: rgba(147, 129, 255, 0.25);
+  selection-color: #1E293B;
 }
 
-/* Custom Scrollbar */
+/* Custom Pastel Scrollbar */
 ::-webkit-scrollbar {
-  width: 6px;
+  width: 7px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #030712;
+  background: #E8F3FD;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #1e293b;
+  background: #B6D5F2;
   border-radius: 9999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #334155;
+  background: #90BEE6;
+}
+
+/* Pastel UI Design System */
+.pastel-card {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  box-shadow: 0 20px 50px -12px rgba(99, 115, 143, 0.15), 0 0 1px 1px rgba(255, 255, 255, 0.8);
+}
+
+.pastel-card-hover {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.pastel-card-hover:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 25px 60px -12px rgba(88, 107, 138, 0.22);
+}
+
+.pastel-pill {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 0 4px 15px -2px rgba(100, 116, 139, 0.08);
+}
+
+.pastel-bubble {
+  position: relative;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px -5px rgba(71, 85, 105, 0.15);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+.pastel-bubble::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 24px;
+  width: 0;
+  height: 0;
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-top: 8px solid #ffffff;
 }
 
 /* Glassmorphism Utilities */
 .glass-panel {
-  background: rgba(15, 23, 42, 0.45);
+  background: rgba(255, 255, 255, 0.82);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 0 12px 36px 0 rgba(100, 116, 139, 0.12);
 }
 
 .glass-panel-hover {
@@ -54,16 +100,16 @@ body {
 }
 
 .glass-panel-hover:hover {
-  background: rgba(30, 41, 59, 0.6);
-  border-color: rgba(245, 158, 11, 0.25);
-  box-shadow: 0 0 25px rgba(245, 158, 11, 0.15);
+  background: rgba(255, 255, 255, 0.95);
+  border-color: rgba(147, 129, 255, 0.4);
+  box-shadow: 0 14px 40px rgba(147, 129, 255, 0.15);
   transform: translateY(-2px);
 }
 
 .glass-pill {
-  background: rgba(255, 255, 255, 0.05);
+  background: rgba(255, 255, 255, 0.75);
   backdrop-filter: blur(8px);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.85);
 }
 
 /* Glow effects */

@@ -9,6 +9,33 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
+        sky: {
+          50: "#F5F9FD",
+          100: "#EAF3FB",
+          200: "#DCEEFF",
+          300: "#BFDDF5",
+          400: "#9CC7EC",
+          500: "#6EA9DC",
+          600: "#4B8EC7",
+        },
+        pastel: {
+          cream: "#FFF8EC",
+          warmwhite: "#FFFDF8",
+          lavender: "#E6E1FA",
+          "lavender-dark": "#C8BFF3",
+          peach: "#FDEEE6",
+          "peach-dark": "#F6C9B2",
+          mint: "#E2F5E8",
+          "mint-dark": "#BDE6C8",
+          sunshine: "#FEF3D6",
+          "sunshine-dark": "#FCDD8F",
+          rose: "#FDE8ED",
+          "rose-dark": "#F9B7C7",
+          blue: "#E1EEFB",
+          slate: "#334155",
+          charcoal: "#1E293B",
+          muted: "#64748B",
+        },
         cosmos: {
           950: "#020408",
           900: "#030712",

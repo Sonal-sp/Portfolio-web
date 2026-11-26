@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import { motion } from "framer-motion";
-import { Rocket, Mail, Linkedin, Github, BookOpen, MapPin, Send, CheckCircle2 } from "lucide-react";
+import { Rocket, Mail, Github, MapPin, Send, CheckCircle2 } from "lucide-react";
 import { PORTFOLIO_DATA } from "@/data/portfolioData";
 
 export const NextMissionSection: React.FC = () => {
@@ -57,36 +57,6 @@ export const NextMissionSection: React.FC = () => {
             </a>
 
             <a
-              href={PORTFOLIO_DATA.personal.linkedin}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="p-4 rounded-2xl bg-white/5 border border-white/10 hover:border-gold-500/40 text-starlight-200 hover:text-white flex items-center gap-3 transition-all group"
-            >
-              <div className="w-9 h-9 rounded-xl bg-blue-500/10 border border-blue-500/30 flex items-center justify-center text-blue-400 group-hover:scale-110 transition-transform">
-                <Linkedin className="w-4 h-4" />
-              </div>
-              <div className="flex flex-col">
-                <span className="text-[10px] text-starlight-400">LINKEDIN PROFILE</span>
-                <span className="font-bold text-sm text-starlight-100">linkedin.com/in/sonal-parmar</span>
-              </div>
-            </a>
-
-            <a
-              href={PORTFOLIO_DATA.personal.medium}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="p-4 rounded-2xl bg-white/5 border border-white/10 hover:border-gold-500/40 text-starlight-200 hover:text-white flex items-center gap-3 transition-all group"
-            >
-              <div className="w-9 h-9 rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 group-hover:scale-110 transition-transform">
-                <BookOpen className="w-4 h-4" />
-              </div>
-              <div className="flex flex-col">
-                <span className="text-[10px] text-starlight-400">MEDIUM ARTICLES</span>
-                <span className="font-bold text-sm text-starlight-100">medium.com/@airryaxolotl2607</span>
-              </div>
-            </a>
-
-            <a
               href={PORTFOLIO_DATA.personal.github}
               target="_blank"
               rel="noopener noreferrer"
@@ -96,7 +66,7 @@ export const NextMissionSection: React.FC = () => {
                 <Github className="w-4 h-4" />
               </div>
               <div className="flex flex-col">
-                <span className="text-[10px] text-starlight-400">GITHUB PROFILE</span>
+                <span className="text-[10px] text-starlight-400">GITHUB (CODE & REPOSITORIES)</span>
                 <span className="font-bold text-sm text-starlight-100">github.com/Sonal-sp</span>
               </div>
             </a>
