@@ -1,3 +1,24 @@
+export type LocationId =
+  | "project-city"
+  | "developer-workspace"
+  | "ai-research-lab"
+  | "about-me"
+  | "contact-station";
+
+export interface GlobeLocation {
+  id: LocationId;
+  name: string;
+  subtitle: string;
+  tagline: string;
+  lat: number;
+  lon: number;
+  color: string;
+  roofColor: string;
+  accentColor: string;
+  characterNote: string;
+  badge: string;
+}
+
 export interface CityBuilding {
   id: string;
   name: string;
@@ -88,8 +109,10 @@ export const PORTFOLIO_DATA = {
     email: "sonal.parmar@somaiya.edu",
     phone: "+91 8766686204",
     github: "https://github.com/Sonal-sp",
+    linkedin: "https://www.linkedin.com/in/sonal-parmar-8898752a2",
+    leetcode: "https://leetcode.com/u/Sonal_parmar/",
     resumeUrl: "#",
-    version: "v6.0.0-3D-CITY",
+    version: "v7.0.0-DIGITAL-WORLD",
     stats: {
       projectsBuilt: 9,
       nationalRank: "MH CET Rank 1566",
@@ -98,6 +121,74 @@ export const PORTFOLIO_DATA = {
       status: "DJSCE CSE (Data Science)",
     }
   },
+
+  globeLocations: [
+    {
+      id: "project-city",
+      name: "Project City",
+      subtitle: "Built Systems & Applications",
+      tagline: "Skyline of 9 shipped projects across Rust, AI, Web & IoT",
+      lat: 20,
+      lon: 12,
+      color: "#F3EFFF",
+      roofColor: "#B7A6FB",
+      accentColor: "#7C63F6",
+      characterNote: "Welcome to Project City! Click to inspect architectures, live demos, and code.",
+      badge: "9 Projects",
+    },
+    {
+      id: "developer-workspace",
+      name: "Developer Workspace",
+      subtitle: "Skills, Stack & Engineering Tools",
+      tagline: "Programming languages, frameworks, databases & dev tools",
+      lat: -6,
+      lon: 76,
+      color: "#E8F4FD",
+      roofColor: "#93C5FD",
+      accentColor: "#3B82F6",
+      characterNote: "Crafting systems with Rust, Python, TypeScript, React, Flutter & Supabase.",
+      badge: "Tech Stack",
+    },
+    {
+      id: "ai-research-lab",
+      name: "AI Research Lab",
+      subtitle: "Data Science, AI, ML & Editorial",
+      tagline: "DJSCE Data Science, S4DS Creatives, DJS Polygon & AI pipelines",
+      lat: 28,
+      lon: -115,
+      color: "#E8FAF0",
+      roofColor: "#86EFAC",
+      accentColor: "#10B981",
+      characterNote: "Exploring NLP sentiment, voice AI, computer vision & data science communities.",
+      badge: "AI & Data",
+    },
+    {
+      id: "about-me",
+      name: "About Me",
+      subtitle: "Curiosity Cottage & Journey",
+      tagline: "DJSCE B.Tech CSE (DS), MH CET Rank 1566, KJS Polytechnic 94%",
+      lat: -18,
+      lon: -42,
+      color: "#FFF8EC",
+      roofColor: "#F6C8B6",
+      accentColor: "#F59E0B",
+      characterNote: "Hi! I'm Sonal—curious about how systems work from microcontrollers to web.",
+      badge: "Identity",
+    },
+    {
+      id: "contact-station",
+      name: "Contact Station",
+      subtitle: "Postal Signal & Social Hub",
+      tagline: "Send a message directly via Supabase or connect across platforms",
+      lat: -18,
+      lon: 152,
+      color: "#FFF0F3",
+      roofColor: "#FDA4AF",
+      accentColor: "#F43F5E",
+      characterNote: "Relay open! Drop a message in the dispatch box or connect on GitHub.",
+      badge: "Message Me",
+    },
+  ] as GlobeLocation[],
 
   cityBuildings: [
     {
@@ -954,6 +1045,80 @@ export const PORTFOLIO_DATA = {
       liveUrl: "https://swift-shift-xi.vercel.app/"
     }
   ] as ProjectMission[],
+
+  workspaceSkills: [
+    {
+      id: "languages",
+      title: "Programming Languages",
+      accent: "#3B82F6",
+      description: "Core languages powering systems software, data science, mobile, and web applications.",
+      items: [
+        { name: "Rust", context: "mini_redis async key-value cache & TCP engine" },
+        { name: "Python", context: "Nova Voice AI, Cine-AI, CyberGuard Flask, Pandas/NumPy" },
+        { name: "TypeScript & JavaScript", context: "Next.js 14, Three.js / R3F, MediaPipe AR, WebRTC" },
+        { name: "C & C++ / Embedded C", context: "ESP32 C3 SafeStep firmware, pointers & algorithms" },
+        { name: "Java", context: "OOP discipline, multithreading & data structures" },
+        { name: "Dart", context: "SafeStep Flutter mobile app & Infosys Certification" },
+        { name: "SQL & PHP", context: "Relational schemas, normalized queries & web forms" }
+      ]
+    },
+    {
+      id: "frameworks",
+      title: "Frameworks & Libraries",
+      accent: "#8B5CF6",
+      description: "Full-stack UI, 3D WebGL, async runtimes, and cross-platform mobile frameworks.",
+      items: [
+        { name: "React & Next.js 14", context: "App Router, Interactive Web Apps & Portfolio World" },
+        { name: "Three.js / React Three Fiber", context: "Geo-Insights & 3D Miniature Digital Globe" },
+        { name: "Tailwind CSS & Framer Motion", context: "Pastel design systems & physics UI transitions" },
+        { name: "Tokio & egui (eframe)", context: "Multi-threaded async runtime & Rust GUI client" },
+        { name: "Flutter & Riverpod", context: "SafeStep companion mobile app for caregivers" },
+        { name: "Flask, FastAPI & Streamlit", context: "CyberGuard Pro & Cine-AI ML web deployments" },
+        { name: "Node.js & Express", context: "REST APIs & event-driven middleware services" }
+      ]
+    },
+    {
+      id: "databases",
+      title: "Databases & Persistence",
+      accent: "#10B981",
+      description: "Relational engines, cloud backends, document stores, and custom disk persistence.",
+      items: [
+        { name: "Supabase & PostgreSQL", context: "Row Level Security, migrations & Data APIs" },
+        { name: "In-Memory Cache + AOF Logs", context: "Custom RESP2 store with disk recovery in mini_redis" },
+        { name: "Firebase / Cloud Firestore", context: "SafeStep health profiles & real-time alerts" },
+        { name: "MySQL", context: "Normalized RDBMS schemas, indexing & joins" },
+        { name: "MongoDB & SQLite", context: "Document pipelines & lightweight offline storage" }
+      ]
+    },
+    {
+      id: "tools",
+      title: "Developer Tools & Platforms",
+      accent: "#F59E0B",
+      description: "Build chains, hardware IDEs, API testers, design tools, and cloud shipping.",
+      items: [
+        { name: "Git & GitHub", context: "Branching, clean commit workflows & REST API" },
+        { name: "Cargo / Rust CLI & VS Code", context: "Systems profiling, Rust-analyzer & TypeScript DX" },
+        { name: "Docker & Linux CLI", context: "Container builds, bash & KJSSC IT systems" },
+        { name: "Arduino IDE & ESP32 C3", context: "6-DOF MPU6050 sensor calibration & serial debug" },
+        { name: "Android Studio & Postman", context: "Mobile profiling & REST endpoint collections" },
+        { name: "Vite, Vercel & Figma", context: "Fast bundling, CI/CD deploys & S4DS creatives" }
+      ]
+    },
+    {
+      id: "technologies",
+      title: "AI, Data & Core Technologies",
+      accent: "#EC4899",
+      description: "Applied data science, computer vision, WebRTC, and workflow automation.",
+      items: [
+        { name: "NLP & TextBlob / Sentiment", context: "Cine-AI live review polarity pipeline" },
+        { name: "Pandas, NumPy & Data Modeling", context: "Coursera & Cisco Data Science exploratory workflows" },
+        { name: "MediaPipe Hand Tracking", context: "21-landmark 3D gesture physics in Pokemon AR Sim" },
+        { name: "SpeechRecognition & pyttsx3", context: "Real-time acoustic intent engine in Nova AI" },
+        { name: "WebRTC & HTML5 Canvas 2D", context: "Client-side photostrip rendering in Purikara Booth" },
+        { name: "n8n Webhooks & Twilio API", context: "Automated sub-2s WhatsApp/Email SOS pipeline" }
+      ]
+    }
+  ],
 
   thoughtArchive: [
     {

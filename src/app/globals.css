@@ -13,13 +13,13 @@
   scroll-behavior: smooth;
 }
 
+html,
 body {
   background-color: #DCEEFF;
   color: #1E293B;
   font-family: var(--font-inter);
-  overflow-x: hidden;
-  selection-background-color: rgba(147, 129, 255, 0.25);
-  selection-color: #1E293B;
+  overflow: hidden;
+  height: 100%;
 }
 
 /* Custom Pastel Scrollbar */
